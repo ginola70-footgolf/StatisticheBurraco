@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-08T08:47:14.823128+00:00",
+  "aggiornato": "2026-12-09T08:10:34.711091+00:00",
   "player1": "ginola700",
   "avversari": {
     "zappaclaud": {
@@ -540,14 +540,52 @@
     "Giangi72": {
       "avversario": "Giangi72",
       "totali": {
-        "ginola_vittorie": 80,
-        "opponent_vittorie": 56,
-        "totale_partite": 136,
-        "giorni_giocati": 58,
-        "ginola_pct": 58.8,
-        "opponent_pct": 41.2
+        "ginola_vittorie": 81,
+        "opponent_vittorie": 60,
+        "totale_partite": 141,
+        "giorni_giocati": 59,
+        "ginola_pct": 57.4,
+        "opponent_pct": 42.6
       },
       "per_giorno": [
+        {
+          "data": "08/12/2026",
+          "ginola_vittorie": 1,
+          "opponent_vittorie": 4,
+          "partite": [
+            {
+              "ginola_score": 1765,
+              "opponent_score": 2350,
+              "winner": "Giangi72",
+              "tipo": "finepartita"
+            },
+            {
+              "ginola_score": 1905,
+              "opponent_score": 2400,
+              "winner": "Giangi72",
+              "tipo": "finepartita"
+            },
+            {
+              "ginola_score": 40,
+              "opponent_score": 2375,
+              "winner": "Giangi72",
+              "tipo": "finepartita"
+            },
+            {
+              "ginola_score": 2215,
+              "opponent_score": 645,
+              "winner": "ginola700",
+              "tipo": "finepartita"
+            },
+            {
+              "ginola_score": 885,
+              "opponent_score": 2380,
+              "winner": "Giangi72",
+              "tipo": "finepartita"
+            }
+          ],
+          "n_partite": 5
+        },
         {
           "data": "07/12/2026",
           "ginola_vittorie": 2,
