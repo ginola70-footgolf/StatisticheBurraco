@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-17T03:40:16.662588+00:00",
+  "aggiornato": "2026-12-18T02:54:21.596853+00:00",
   "player1": "ginola700",
   "avversari": {
     "zappaclaud": {
@@ -369,13 +369,27 @@
       "avversario": "Giangi72",
       "totali": {
         "ginola_vittorie": 74,
-        "opponent_vittorie": 57,
-        "totale_partite": 131,
-        "giorni_giocati": 56,
-        "ginola_pct": 56.5,
-        "opponent_pct": 43.5
+        "opponent_vittorie": 58,
+        "totale_partite": 132,
+        "giorni_giocati": 57,
+        "ginola_pct": 56.1,
+        "opponent_pct": 43.9
       },
       "per_giorno": [
+        {
+          "data": "17/12/2026",
+          "ginola_vittorie": 0,
+          "opponent_vittorie": 1,
+          "partite": [
+            {
+              "ginola_score": 485,
+              "opponent_score": 2415,
+              "winner": "Giangi72",
+              "tipo": "finepartita"
+            }
+          ],
+          "n_partite": 1
+        },
         {
           "data": "16/12/2026",
           "ginola_vittorie": 1,
