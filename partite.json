@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-01T04:20:03.579512+00:00",
+  "aggiornato": "2027-01-02T03:50:31.010245+00:00",
   "player1": "ginola700",
   "avversari": {
     "zappaclaud": {
@@ -86,14 +86,66 @@
     "Giangi72": {
       "avversario": "Giangi72",
       "totali": {
-        "ginola_vittorie": 80,
-        "opponent_vittorie": 61,
-        "totale_partite": 141,
-        "giorni_giocati": 53,
-        "ginola_pct": 56.7,
-        "opponent_pct": 43.3
+        "ginola_vittorie": 83,
+        "opponent_vittorie": 64,
+        "totale_partite": 147,
+        "giorni_giocati": 55,
+        "ginola_pct": 56.5,
+        "opponent_pct": 43.5
       },
       "per_giorno": [
+        {
+          "data": "02/01/2027",
+          "ginola_vittorie": 0,
+          "opponent_vittorie": 2,
+          "partite": [
+            {
+              "ginola_score": 150,
+              "opponent_score": 2015,
+              "winner": "Giangi72",
+              "tipo": "finepartita"
+            },
+            {
+              "ginola_score": 1530,
+              "opponent_score": 2095,
+              "winner": "Giangi72",
+              "tipo": "finepartita"
+            }
+          ],
+          "n_partite": 2
+        },
+        {
+          "data": "01/01/2027",
+          "ginola_vittorie": 3,
+          "opponent_vittorie": 1,
+          "partite": [
+            {
+              "ginola_score": 920,
+              "opponent_score": 2150,
+              "winner": "Giangi72",
+              "tipo": "finepartita"
+            },
+            {
+              "ginola_score": 2215,
+              "opponent_score": 1715,
+              "winner": "ginola700",
+              "tipo": "finepartita"
+            },
+            {
+              "ginola_score": 2405,
+              "opponent_score": 1540,
+              "winner": "ginola700",
+              "tipo": "finepartita"
+            },
+            {
+              "ginola_score": 2165,
+              "opponent_score": 1440,
+              "winner": "ginola700",
+              "tipo": "finepartita"
+            }
+          ],
+          "n_partite": 4
+        },
         {
           "data": "31/12/2026",
           "ginola_vittorie": 2,
